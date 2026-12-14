@@ -1,7 +1,7 @@
-# Address Identifier
-Tool to identify forms of address. Starting with address pronouns in German.
+# German Address Pronoun Detection
+Source code for the paper. 
 
-### Run the address identifier pipeline:
+### Run the pipeline:
 1. Create a Python virtualenv (e.g., `virtualenv --python=python3 .venv`)
 2. activate the virtualenv (e.g., `source .venv/bin/activate` or `.venv/Scripts/activate.ps1`)
 3. install the requirements via `pip install -r requirements.txt` within in the venv

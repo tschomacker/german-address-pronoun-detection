@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Schomacker"
+  given-names: "Thorben"
+  orcid: "0009-0002-3577-341X"
+title: "Address Pronouns in German Easy Language"
+version: 0.1
+date-released: 2026-12-14
+url: "https://github.com/tschomacker/german-address-pronoun-detection"
